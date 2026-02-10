@@ -1,0 +1,549 @@
+image,label,gt_items
+1725353808877_image_data.jpg,"Whole grain bread, Banana, Walnuts, Tea/Coffee with milk","['whole grain bread', 'banana', 'walnuts', 'tea/coffee with milk']"
+1725364726950_image_data.jpg,Vegetable soup,['vegetable soup']
+1725388316742_image_data.jpg,"Tortilla wrap, Cherry tomatoes, Minced meat, Broccoli , Red pepper, Lettuce","['tortilla wrap', 'cherry tomatoes', 'minced meat', 'broccoli', 'red pepper', 'lettuce']"
+1725433857350_image_data.jpg,"Whole grain bread, Scrambled eggs, Tea/Coffee","['whole grain bread', 'scrambled eggs', 'tea/coffee']"
+1725444080549_image_data.jpg,"Whole grain bread with butter, Banana, Pecans, Tea/Coffee with milk","['whole grain bread with butter', 'banana', 'pecans', 'tea/coffee with milk']"
+1725465468547_image_data.jpg,Vegetable soup,['vegetable soup']
+1725471656664_image_data.jpg,"Cherry tomatoes, Strawberries, Scrambled eggs","['cherry tomatoes', 'strawberries', 'scrambled eggs']"
+1725529036985_image_data.jpg,Fruit and nut bar,['fruit and nut bar']
+1725540946512_image_data.jpg,Falafel and Halloumi Wrap,['falafel and halloumi wrap']
+1725558436899_image_data.jpg,Drink with ice (whiskey),['drink with ice (whiskey)']
+1725559192097_image_data.jpg,"Rice, Chicken meat, Spring onions","['rice', 'chicken meat', 'spring onions']"
+1725559989092_image_data.jpg,Chocolate ice cream bar,['chocolate ice cream bar']
+1725606966325_image_data.jpg,Tea/Coffee with milk,['tea/coffee with milk']
+1725621736345_image_data.jpg,"Doughnut with filling, Baguette sandwich","['doughnut with filling', 'baguette sandwich']"
+1725641001595_image_data.jpg,Quesadillas ,['quesadillas']
+1725695142775_image_data.jpg,"Whole grain bread, Scrambled eggs, Tea with milk","['whole grain bread', 'scrambled eggs', 'tea with milk']"
+1725708006165_image_data.jpg,"Ground beef, Fried rice, Brocolli","['ground beef', 'fried rice', 'brocolli']"
+1725726526353_image_data.jpg,"Crisps, Soft drink","['crisps', 'soft drink']"
+1725735802291_image_data.jpg,"Spring rolls, Noodle soup","['spring rolls', 'noodle soup']"
+1725782449780_image_data.jpg,Tea with milk,['tea with milk']
+1725784898353_image_data.jpg,"Whole grain bread, Scrambled eggs, Strawberries, Tea with milk","['whole grain bread', 'scrambled eggs', 'strawberries', 'tea with milk']"
+1725799923216_image_data.jpg,Chicken wing,['chicken wing']
+1725799988692_image_data.jpg,"Chicken wings , Pho","['chicken wings', 'pho']"
+1725801364254_image_data.jpg,"Pound cake, Walnuts, Tea","['pound cake', 'walnuts', 'tea']"
+1725805974606_image_data.jpg,"Pound cake, Tea with milk","['pound cake', 'tea with milk']"
+1725815975231_image_data.jpg,"Fusilli pasta, Cherry tomatoes, Grated cheese (parmesan) ","['fusilli pasta', 'cherry tomatoes', 'grated cheese (parmesan)']"
+1725884081424_image_data.jpg,"Spinach, Tortilla wrap, Chicken meat, Lentils","['spinach', 'tortilla wrap', 'chicken meat', 'lentils']"
+1725886145510_image_data.jpg,"Pound cake, Walnuts, Tea with milk","['pound cake', 'walnuts', 'tea with milk']"
+1725907573583_image_data.jpg,"Broccoli, Sauce","['broccoli', 'sauce']"
+1726660963282_image_data.jpg,"Quinoa salad, Sweet potatoes, Chicken meat","['quinoa salad', 'sweet potatoes', 'chicken meat']"
+1726661121892_image_data.jpg,Zucchini,['zucchini']
+1726663206785_image_data.jpg,Pound cake,['pound cake']
+1726674510718_image_data.jpg,Grapes,['grapes']
+1726675009644_image_data.jpg,"Grapes, Walnuts","['grapes', 'walnuts']"
+1726684151714_image_data.jpg,Radishes,['radishes']
+1726685344058_image_data.jpg,"Tortilla wrap, Red pepper, Radishes, Parsley, Ground beef","['tortilla wrap', 'red pepper', 'radishes', 'parsley', 'ground beef']"
+1726686634075_image_data.jpg,Biscuit,['biscuit']
+1726731585018_image_data.jpg,"Whole grain bread , Scrambled eggs, Tea with milk","['whole grain bread', 'scrambled eggs', 'tea with milk']"
+1726732199128_image_data.jpg,"Grapes, Cherry tomatoes, Cucumber, Sweet corn, Onion, Black beans","['grapes', 'cherry tomatoes', 'cucumber', 'sweet corn', 'onion', 'black beans']"
+1726740652596_image_data.jpg,Grapes,['grapes']
+1726750786231_image_data.jpg,"Zucchini, Sweet potatoes, Sweet corn, Cucumber, Cherry tomatoes, Chicken meat, Onion, Black beans","['zucchini', 'sweet potatoes', 'sweet corn', 'cucumber', 'cherry tomatoes', 'chicken meat', 'onion', 'black beans']"
+1726750942749_image_data.jpg,"Cheese, Pickled onions","['cheese', 'pickled onions']"
+1726770050162_image_data.jpg,"Rice, Chicken meat with vegetables","['rice', 'chicken meat with vegetables']"
+1726837180741_image_data.jpg,Bread,['bread']
+1726837196940_image_data.jpg,"Scallops , Bread with butter","['scallops', 'bread with butter']"
+1726837229705_image_data.jpg,"Poached egg, Broccoli, Almonds, Red sauce","['poached egg', 'broccoli', 'almonds', 'red sauce']"
+1726837630797_image_data.jpg,"Lobster, Lemon, Sea Beans","['lobster', 'lemon', 'sea beans']"
+1726838049149_image_data.jpg,Sandwich,['sandwich']
+1726850679162_image_data.jpg,"Bread with spread, Iced drink","['bread with spread', 'iced drink']"
+1726853177441_image_data.jpg,"Fish, Sea Beans","['fish', 'sea beans']"
+1726854733396_image_data.jpg,"Pie, Whipped cream","['pie', 'whipped cream']"
+1726907104432_image_data.jpg,Tea with milk,['tea with milk']
+1726907182939_image_data.jpg,"Whole grain bread, Poached egg, Avocado spread, Bacon","['whole grain bread', 'poached egg', 'avocado spread', 'bacon']"
+1726917932812_image_data.jpg,Tea with milk,['tea with milk']
+1726920994795_image_data.jpg,"Cheese sticks, Cheese ","['cheese sticks', 'cheese']"
+1726921013604_image_data.jpg,"Rocket, Nuts, Mozzarella, Figs","['rocket', 'nuts', 'mozzarella', 'figs']"
+1726921065313_image_data.jpg,"Fish, Greens","['fish', 'greens']"
+1726945052786_image_data.jpg,"Bread  , Olives","['bread', 'olives']"
+1726945084335_image_data.jpg,Broccoli ,['broccoli']
+1726947255732_image_data.jpg,Pie,['pie']
+1726994173347_image_data.jpg,"Sausage, Fried eggs, Bacon, Tomato, Hash brown","['sausage', 'fried eggs', 'bacon', 'tomato', 'hash brown']"
+1726994399924_image_data.jpg,Toasted bread with butter,['toasted bread with butter']
+1726998538314_image_data.jpg,Doughnut with vanilla cream,['doughnut with vanilla cream']
+1727007584076_image_data.jpg,Green peppers,['green peppers']
+1727007954563_image_data.jpg,"Tomatoes, Cheese ","['tomatoes', 'cheese']"
+1727007966741_image_data.jpg,"Beans, Black beans, Red peppers, Parsley","['beans', 'black beans', 'red peppers', 'parsley']"
+1727008465598_image_data.jpg,Potato omelette,['potato omelette']
+1727024545580_image_data.jpg,"Cherry tomatoes, Beans, Green peppers","['cherry tomatoes', 'beans', 'green peppers']"
+1727081581445_image_data.jpg,"Scrambled eggs, Cherry tomatoes, Spinach","['scrambled eggs', 'cherry tomatoes', 'spinach']"
+1727081721747_image_data.jpg,"Whole grain bread with butter, Tea with milk","['whole grain bread with butter', 'tea with milk']"
+1727101675042_image_data.jpg,"Tortilla wrap, Ham, Cherry tomatoes, Cucumber, Sweet corn, Onion","['tortilla wrap', 'ham', 'cherry tomatoes', 'cucumber', 'sweet corn', 'onion']"
+1727111820350_image_data.jpg,Carrots,['carrots']
+1727114551241_image_data.jpg,Broccoli ,['broccoli']
+1727115560258_image_data.jpg,"Spaghetti, Tomato sauce","['spaghetti', 'tomato sauce']"
+1727115575215_image_data.jpg,"Broccoli , Lemon","['broccoli', 'lemon']"
+1727118597349_image_data.jpg,Biscuit,['biscuit']
+1727166073598_image_data.jpg,Tea with milk,['tea with milk']
+1727167051533_image_data.jpg,"Spinach, Mushrooms","['spinach', 'mushrooms']"
+1727167292325_image_data.jpg,Scrambled eggs,['scrambled eggs']
+1727186035450_image_data.jpg,"Chicken meat, Cauliflower","['chicken meat', 'cauliflower']"
+1727186764919_image_data.jpg,"Walnuts, Raisins","['walnuts', 'raisins']"
+1727199497899_image_data.jpg,Grapes,['grapes']
+1727201592062_image_data.jpg,Biscuit,['biscuit']
+1727209775956_image_data.jpg,Biscuit,['biscuit']
+1724241301277_image_data.jpg,Granola bar,['granola bar']
+1724246632266_image_data.jpg,"Corn thin, Spread","['corn thin', 'spread']"
+1724255145715_image_data.jpg,Apple,['apple']
+1724265503463_image_data.jpg,"Fried chicken meat, Rice","['fried chicken meat', 'rice']"
+1724311634246_image_data.jpg,"Milk, Cornflakes","['milk', 'cornflakes']"
+1724320917474_image_data.jpg,"Pretzel sticks, Fortune cookie","['pretzel sticks', 'fortune cookie']"
+1724323083647_image_data.jpg,Fortune cookie,['fortune cookie']
+1724328901710_image_data.jpg,Noodles,['noodles']
+1724338034822_image_data.jpg,"Corn thin, Spread","['corn thin', 'spread']"
+1724338215331_image_data.jpg,"Corn thin, Spread","['corn thin', 'spread']"
+1724342355146_image_data.jpg,Apple,['apple']
+1724347880075_image_data.jpg,Cashews,['cashews']
+1724396044000_image_data.jpg,Cheese puffs,['cheese puffs']
+1724397876720_image_data.jpg,"Corn Thins, Ham / Salmon, Sauce","['corn thins', 'ham / salmon', 'sauce']"
+1724399686492_image_data.jpg,Strawberries,['strawberries']
+1724402886513_image_data.jpg,Cheese puffs,['cheese puffs']
+1724406147727_image_data.jpg,Cashews,['cashews']
+1724411772863_image_data.jpg,Hash browns,['hash browns']
+1724420327686_image_data.jpg,Cashews,['cashews']
+1724426503844_image_data.jpg,"Milk, Cornflakes, Walnuts","['milk', 'cornflakes', 'walnuts']"
+1724442949914_image_data.jpg,Pizza,['pizza']
+1724483357922_image_data.jpg,Cashews,['cashews']
+1724490574088_image_data.jpg,Pizza,['pizza']
+1724505605426_image_data.jpg,Cashews,['cashews']
+1724506969235_image_data.jpg,Pizza,['pizza']
+1724521981494_image_data.jpg,Cheese puffs,['cheese puffs']
+1724529639323_image_data.jpg,Pizza,['pizza']
+1724573232152_image_data.jpg,"Milk, Cornflakes, Walnuts","['milk', 'cornflakes', 'walnuts']"
+1724579324428_image_data.jpg,Cashews,['cashews']
+1724579661991_image_data.jpg,Apple,['apple']
+1724593866378_image_data.jpg,Almonds,['almonds']
+1724594419409_image_data.jpg,"Strawberries, Kiwi, Apple","['strawberries', 'kiwi', 'apple']"
+1724594576703_image_data.jpg,Chocolate popcorn,['chocolate popcorn']
+1724602146214_image_data.jpg,Ice cream,['ice cream']
+1724607388235_image_data.jpg,"Mashed potatoes, Broccoli","['mashed potatoes', 'broccoli']"
+1724607413455_image_data.jpg,"Mashed potatoes, Broccoli","['mashed potatoes', 'broccoli']"
+1724660648342_image_data.jpg,"Pasta, Tomato sauce, Ground beef","['pasta', 'tomato sauce', 'ground beef']"
+1724674539238_image_data.jpg,Crisps,['crisps']
+1724689408094_image_data.jpg,Cheese puffs,['cheese puffs']
+1724694268984_image_data.jpg,Apple,['apple']
+1724696771563_image_data.jpg,"Rice, Chicken meat, Pineapple, Red Peppers, Sesame seeds","['rice', 'chicken meat', 'pineapple', 'red peppers', 'sesame seeds']"
+1724741952564_image_data.jpg,Cheese puffs,['cheese puffs']
+1724744955602_image_data.jpg,Bread with spread,['bread with spread']
+1724751465965_image_data.jpg,Ham,['ham']
+1724757969434_image_data.jpg,Cheese puffs,['cheese puffs']
+1724767674966_image_data.jpg,"Rice, Sweet corn, Chicken meat","['rice', 'sweet corn', 'chicken meat']"
+1724789487591_image_data.jpg,French fries,['french fries']
+1724841739427_image_data.jpg,"Milk, Cornflakes, Walnuts","['milk', 'cornflakes', 'walnuts']"
+1724846763177_image_data.jpg,Blackberries,['blackberries']
+1724847418253_image_data.jpg,"Rice, Fish/Chicken meat","['rice', 'fish/chicken meat']"
+1724855827627_image_data.jpg,Soft pretzel,['soft pretzel']
+1724859797302_image_data.jpg,Tortilla chips,['tortilla chips']
+1724870333423_image_data.jpg,"Corn, Chicken leg, Cauliflower, Broccoli, Carrots","['corn', 'chicken leg', 'cauliflower', 'broccoli', 'carrots']"
+1725005622709_image_data.jpg,"Corn thins, Spread","['corn thins', 'spread']"
+1725006008323_image_data.jpg,"Corn thins, Spread","['corn thins', 'spread']"
+1725011206789_image_data.jpg,"Fish sticks, Lemon","['fish sticks', 'lemon']"
+1725088201154_image_data.jpg,"Milk, Cornflakes, Walnuts","['milk', 'cornflakes', 'walnuts']"
+1725096095193_image_data.jpg,"Rice, Chicken meat, Red Peppers","['rice', 'chicken meat', 'red peppers']"
+1725111917283_image_data.jpg,Bread crusts,['bread crusts']
+1725113534760_image_data.jpg,"Mashed potatoes, Asparagus, Bacon","['mashed potatoes', 'asparagus', 'bacon']"
+1725131126883_image_data.jpg,"Rice, Sweet corn, Meat","['rice', 'sweet corn', 'meat']"
+1725131830250_image_data.jpg,"Tomatoes, Cucumber, Sweet corn, Greens","['tomatoes', 'cucumber', 'sweet corn', 'greens']"
+1725132435350_image_data.jpg,"Tomatoes, Cucumber, Sweet corn, Greens, Olives","['tomatoes', 'cucumber', 'sweet corn', 'greens', 'olives']"
+1725269100137_image_data.jpg,Cheese snacks,['cheese snacks']
+1725274694611_image_data.jpg,Fish  ,['fish']
+1725282071821_image_data.jpg,Pretzel sticks,['pretzel sticks']
+1725296327638_image_data.jpg,Pretzel sticks,['pretzel sticks']
+1725296440003_image_data.jpg,Pretzel sticks,['pretzel sticks']
+1725348252499_image_data.jpg,Almonds ,['almonds']
+1725351331269_image_data.jpg,Shrimp pad thai,['shrimp pad thai']
+1725364114009_image_data.jpg,Salad,['salad']
+1725375292400_image_data.jpg,"Milk, Cornflakes, Walnuts, Almonds","['milk', 'cornflakes', 'walnuts', 'almonds']"
+1725380877512_image_data.jpg,Pretzels ,['pretzels']
+1725390505018_image_data.jpg,Pizza,['pizza']
+1725436250573_image_data.jpg,"Milk, Cornflakes, Walnuts, Almonds","['milk', 'cornflakes', 'walnuts', 'almonds']"
+1725445342597_image_data.jpg,Pizza,['pizza']
+1725457738840_image_data.jpg,"Corn thin, Spread","['corn thin', 'spread']"
+1725457884140_image_data.jpg,"Corn thin  , Spread ","['corn thin', 'spread']"
+1725466566466_image_data.jpg,French fries ,['french fries']
+1725474612273_image_data.jpg,"Carrots, Chicken leg, Cauliflower","['carrots', 'chicken leg', 'cauliflower']"
+1725531028940_image_data.jpg,"Milk, Cornflakes, Walnuts, Almonds","['milk', 'cornflakes', 'walnuts', 'almonds']"
+1725538472366_image_data.jpg,"Mashed potatoes, Pork rib","['mashed potatoes', 'pork rib']"
+1725543203531_image_data.jpg,Apple ,['apple']
+1725564958536_image_data.jpg,"Hummus, Olive Oil, Corn thins","['hummus', 'olive oil', 'corn thins']"
+1725613808493_image_data.jpg,Almonds ,['almonds']
+1725616255390_image_data.jpg,Pretzel sticks,['pretzel sticks']
+1725616421956_image_data.jpg,Pretzel sticks,['pretzel sticks']
+1725617849883_image_data.jpg,Chocolate cookies,['chocolate cookies']
+1725623922104_image_data.jpg,"Tomatoes, Onions, Cucumbers, Potatoes","['tomatoes', 'onions', 'cucumbers', 'potatoes']"
+1725647535565_image_data.jpg,Pretzel sticks,['pretzel sticks']
+1725648334854_image_data.jpg,"Chicken wings, Green beans, Green peas, Mashed potatoes","['chicken wings', 'green beans', 'green peas', 'mashed potatoes']"
+1725699838374_image_data.jpg,"Milk, Cornflakes","['milk', 'cornflakes']"
+1725705736725_image_data.jpg,Apple ,['apple']
+1725708980534_image_data.jpg,"Fish, Rice, Sweet corn","['fish', 'rice', 'sweet corn']"
+1725869247509_image_data.jpg,Cheese puffs,['cheese puffs']
+1725871462476_image_data.jpg,Pizza,['pizza']
+1725875418851_image_data.jpg,Pizza,['pizza']
+1725884698380_image_data.jpg,Cheese snacks,['cheese snacks']
+1725902065591_image_data.jpg,Noodles,['noodles']
+1727085894620_image_data.jpg,Cashews,['cashews']
+1727090557672_image_data.jpg,"Milk, Cornflakes","['milk', 'cornflakes']"
+1727102768362_image_data.jpg,Corn thins,['corn thins']
+1727103536238_image_data.jpg,Peach,['peach']
+1724310198705_image_data.jpg,"Coffee with foamed milk, Avocado","['coffee with foamed milk', 'avocado']"
+1724331757505_image_data.jpg,"Banana, Lentils soup","['banana', 'lentils soup']"
+1724396632700_image_data.jpg,"Coffee with foamed milk, Coffee with foamed milk, Ricotta, Orange, Avocado, Whole grain bread with butter, Yogurt","['coffee with foamed milk', 'coffee with foamed milk', 'ricotta', 'orange', 'avocado', 'whole grain bread with butter', 'yogurt']"
+1724413892594_image_data.jpg,Vanilla pudding ,['vanilla pudding']
+1724741761567_image_data.jpg,"Avocado, Coffee with foamed milk, Peanut Butter, Raspberry jam","['avocado', 'coffee with foamed milk', 'peanut butter', 'raspberry jam']"
+1724761234713_image_data.jpg,"Strawberries, Vanilla pudding","['strawberries', 'vanilla pudding']"
+1724827992756_image_data.jpg,"Avocado, Coffee with foamed milk, Peanut Butter, Bread","['avocado', 'coffee with foamed milk', 'peanut butter', 'bread']"
+1724852813242_image_data.jpg,"Green peas, Bao Buns, Green beans, Carrots, Sweet corn, Oranges, Bananas","['green peas', 'bao buns', 'green beans', 'carrots', 'sweet corn', 'oranges', 'bananas']"
+1724852823191_image_data.jpg,"Oranges, Bananas, Bao Buns, Sweet corns, Carrots , Green peas, Green Beans, Heinz mayoracha","['oranges', 'bananas', 'bao buns', 'sweet corns', 'carrots', 'green peas', 'green beans', 'heinz mayoracha']"
+1724856534125_image_data.jpg,"Bananas, Orange, Heinz mayoracha","['bananas', 'orange', 'heinz mayoracha']"
+1724914057113_image_data.jpg,"Bread, Avocado, Coffee with foamed milk, Peanut butter, Ricotta, Gorgonzola","['bread', 'avocado', 'coffee with foamed milk', 'peanut butter', 'ricotta', 'gorgonzola']"
+1725001688543_image_data.jpg,"Bread, Gorgonzola, Avocado, Coffee with foamed milk, Grapefruit, Ricotta","['bread', 'gorgonzola', 'avocado', 'coffee with foamed milk', 'grapefruit', 'ricotta']"
+1725518375273_image_data.jpg,"Coffee with milk, Bread, Avocado, Banana","['coffee with milk', 'bread', 'avocado', 'banana']"
+1725538572145_image_data.jpg,"Coffee, Tangerine, Banana, Pumpkin soup","['coffee', 'tangerine', 'banana', 'pumpkin soup']"
+1725885379113_image_data.jpg,"Bananas, Bao buns","['bananas', 'bao buns']"
+1725949089769_image_data.jpg,"Yogurt, Grapefruit, Peanut Butter, Bread with spread","['yogurt', 'grapefruit', 'peanut butter', 'bread with spread']"
+1726035227615_image_data.jpg,"Bread with spread, Gorgonzola, Avocado, Grapefruit, Ricotta","['bread with spread', 'gorgonzola', 'avocado', 'grapefruit', 'ricotta']"
+1724242925939_image_data.jpg,"Chicken meat, Cherry tomatoes, Broccoli","['chicken meat', 'cherry tomatoes', 'broccoli']"
+1724267716167_image_data.jpg,Pizza,['pizza']
+1724267746730_image_data.jpg,Pizza,['pizza']
+1724415609525_image_data.jpg,Pastry,['pastry']
+1724447867512_image_data.jpg,Spaghetti bolognese,['spaghetti bolognese']
+1724447932568_image_data.jpg,Spaghetti bolognese,['spaghetti bolognese']
+1724761792069_image_data.jpg,Fruit yogurt,['fruit yogurt']
+1724761808456_image_data.jpg,Fruit yogurt,['fruit yogurt']
+1724761961126_image_data.jpg,Fruit yogurt,['fruit yogurt']
+1724767970925_image_data.jpg,"Whole grain bread, Chicken   , Sweet corn, Mayonnaise","['whole grain bread', 'chicken', 'sweet corn', 'mayonnaise']"
+1724767983257_image_data.jpg,"Whole grain bread, Chicken   , Sweet corn, Mayonnaise","['whole grain bread', 'chicken', 'sweet corn', 'mayonnaise']"
+1724788570704_image_data.jpg,"Burger bun, Burger, Burger sauce, Green peas, Green beans, Broccoli","['burger bun', 'burger', 'burger sauce', 'green peas', 'green beans', 'broccoli']"
+1724788597369_image_data.jpg,"Burger bun, Burger, Burger sauce, Green peas, Green beans, Broccoli","['burger bun', 'burger', 'burger sauce', 'green peas', 'green beans', 'broccoli']"
+1724938610764_image_data.jpg,"Whole grain bread, Spinach, Ham, Spread","['whole grain bread', 'spinach', 'ham', 'spread']"
+1724938794771_image_data.jpg,"Whole grain bread, Spinach, Ham, Spread","['whole grain bread', 'spinach', 'ham', 'spread']"
+1725624393000_image_data.jpg,"Rice, Chicken meat, Green beans, Tomatoes","['rice', 'chicken meat', 'green beans', 'tomatoes']"
+1725639587901_image_data.jpg,"Cheese, Ground beef, Flatbread","['cheese', 'ground beef', 'flatbread']"
+1725886352215_image_data.jpg,"Couscous, Cucumber, Tomatoes","['couscous', 'cucumber', 'tomatoes']"
+1725910593457_image_data.jpg,"Burger bun, Tomato slice, Coleslaw, Mayonnaise, Sweet potatoes, Cheese","['burger bun', 'tomato slice', 'coleslaw', 'mayonnaise', 'sweet potatoes', 'cheese']"
+1725912219189_image_data.jpg,"Yogurt, Berries","['yogurt', 'berries']"
+1725963824906_image_data.jpg,Tangerine,['tangerine']
+1725970499486_image_data.jpg,"Couscous, Lettuce, Tomatoes, Sweet corn, Cucumber, Carrots","['couscous', 'lettuce', 'tomatoes', 'sweet corn', 'cucumber', 'carrots']"
+1725973309792_image_data.jpg,Tangerine,['tangerine']
+1726057013809_image_data.jpg,Crisps,['crisps']
+1726057055741_image_data.jpg,Crisps,['crisps']
+1726057455333_image_data.jpg,Croissant,['croissant']
+1726057747048_image_data.jpg,Salad,['salad']
+1726086434191_image_data.jpg,"Rice, Broccoli, Chicken meat, Sesame seeds","['rice', 'broccoli', 'chicken meat', 'sesame seeds']"
+1724246209639_image_data.jpg,"Croissant, Ham, Cheese","['croissant', 'ham', 'cheese']"
+1724274323406_image_data.jpg,"Fried ?, Rice","['fried ?', 'rice']"
+1724320692529_image_data.jpg,"Oatmeal, Dark chocolate, Walnuts","['oatmeal', 'dark chocolate', 'walnuts']"
+1724366001473_image_data.jpg,"Tortilla wrap, Lettuce, Chicken meat","['tortilla wrap', 'lettuce', 'chicken meat']"
+1724407302852_image_data.jpg,"Tortilla wrap, Lettuce, Chicken meat","['tortilla wrap', 'lettuce', 'chicken meat']"
+1724505928407_image_data.jpg,"Chicken meat, Rice, Sweet corn","['chicken meat', 'rice', 'sweet corn']"
+1724537797120_image_data.jpg,"Beans, Rice","['beans', 'rice']"
+1724537856437_image_data.jpg,"Beans, Rice","['beans', 'rice']"
+1724607793877_image_data.jpg,"Sweet potato pakora with Mango chutney, Salad leaves","['sweet potato pakora with mango chutney', 'salad leaves']"
+1724692136553_image_data.jpg,Sourdough bread,['sourdough bread']
+1724692485809_image_data.jpg,"Bagel, Cucumber, Smoked salmon, Philadelphia","['bagel', 'cucumber', 'smoked salmon', 'philadelphia']"
+1725003603824_image_data.jpg,"Sweet potato pakora with Mango chutney, Salad leaves, Pastry","['sweet potato pakora with mango chutney', 'salad leaves', 'pastry']"
+1725019107902_image_data.jpg,"Hummus chips, Blood orange kombucha, Sweet potato falafel and grains salad","['hummus chips', 'blood orange kombucha', 'sweet potato falafel and grains salad']"
+1725299615252_image_data.jpg,"Sweet potato pakora with Mango chutney, Strawberry yogurt","['sweet potato pakora with mango chutney', 'strawberry yogurt']"
+1725354806237_image_data.jpg,"Salmon, Edemame, Rice, Red cabbage, Pepper","['salmon', 'edemame', 'rice', 'red cabbage', 'pepper']"
+1725355679040_image_data.jpg,"Chicken meat, Edemame, Peppers, Sesame seeds, Rice, Coleslaw","['chicken meat', 'edemame', 'peppers', 'sesame seeds', 'rice', 'coleslaw']"
+1724750871144_image_data.jpg,"Cereal, Milk","['cereal', 'milk']"
+1724750905661_image_data.jpg,"Cereal, Milk","['cereal', 'milk']"
+1724755690285_image_data.jpg,Mini cheddars,['mini cheddars']
+1724769597698_image_data.jpg,"Dairy milk chocolate, Sandwich, Potato crisps","['dairy milk chocolate', 'sandwich', 'potato crisps']"
+1724838770156_image_data.jpg,"Cereal, Milk","['cereal', 'milk']"
+1724849577204_image_data.jpg,"Sandwich, Potato crisps","['sandwich', 'potato crisps']"
+1724856650154_image_data.jpg,Chocolate with hazelnuts,['chocolate with hazelnuts']
+1724932965101_image_data.jpg,"Cereal, Milk","['cereal', 'milk']"
+1724955169405_image_data.jpg,"Chicken burger, French fires","['chicken burger', 'french fires']"
+1724959561739_image_data.jpg,Milk chocolates,['milk chocolates']
+1725012413252_image_data.jpg,"Cereal, Milk","['cereal', 'milk']"
+1725275114839_image_data.jpg,Toblerone,['toblerone']
+1725280743573_image_data.jpg,Mini cheddars,['mini cheddars']
+1725287812206_image_data.jpg,Sandwich,['sandwich']
+1725353187513_image_data.jpg,"Cereal, Milk","['cereal', 'milk']"
+1725357822856_image_data.jpg,Toblerone,['toblerone']
+1725359475228_image_data.jpg,Potato crisps,['potato crisps']
+1725374014496_image_data.jpg,Sandwich,['sandwich']
+1725391511851_image_data.jpg,Pizza,['pizza']
+1725457755329_image_data.jpg,Sandwich,['sandwich']
+1725459738997_image_data.jpg,Toblerone,['toblerone']
+1725518242132_image_data.jpg,"Cereal, Milk","['cereal', 'milk']"
+1725545509479_image_data.jpg,"Whole grain bread, Egg, Watercress","['whole grain bread', 'egg', 'watercress']"
+1725545520921_image_data.jpg,"Whole grain bread, Egg, Watercress","['whole grain bread', 'egg', 'watercress']"
+1725874777913_image_data.jpg,Cereal bar,['cereal bar']
+1725882016059_image_data.jpg,"Bread, Butter, Jam, Salt and vinegar crisps","['bread', 'butter', 'jam', 'salt and vinegar crisps']"
+1726053785738_image_data.jpg,Peppermint chocolate,['peppermint chocolate']
+1724417434213_image_data.jpg,Baguette sandwich,['baguette sandwich']
+1724442991259_image_data.jpg,Pie,['pie']
+1724783396854_image_data.jpg,"Spaghetti, Cheese, Olives, Broccoli","['spaghetti', 'cheese', 'olives', 'broccoli']"
+1724837628424_image_data.jpg,Chocolate cake,['chocolate cake']
+1724847357696_image_data.jpg,"Spaghetti, Olives, Cauliflower","['spaghetti', 'olives', 'cauliflower']"
+1724866564750_image_data.jpg,"Pie, Beans, Sweet corn, Green peas, Carrots, Green beans","['pie', 'beans', 'sweet corn', 'green peas', 'carrots', 'green beans']"
+1724868143901_image_data.jpg,Cake,['cake']
+1724955734665_image_data.jpg,Pasta,['pasta']
+1725015360485_image_data.jpg,"Apple, Cheese","['apple', 'cheese']"
+1725016904604_image_data.jpg,KitKat chocolate bar,['kitkat chocolate bar']
+1725045060445_image_data.jpg,"Tomatoes, Peppers, Cucumbers, Limes, Spinach, Cauliflower, Chicken meat","['tomatoes', 'peppers', 'cucumbers', 'limes', 'spinach', 'cauliflower', 'chicken meat']"
+1725307110744_image_data.jpg,Yogurt,['yogurt']
+1725363558626_image_data.jpg,Chocolate caramel bar,['chocolate caramel bar']
+1725363596425_image_data.jpg,Chocolate caramel bar,['chocolate caramel bar']
+1725367959920_image_data.jpg,"Cheese, Crisps, Sandwich","['cheese', 'crisps', 'sandwich']"
+1725383533498_image_data.jpg,"Potatoes, Meat, Mixed vegetables","['potatoes', 'meat', 'mixed vegetables']"
+1725459723672_image_data.jpg,"Cheese, Sandwich","['cheese', 'sandwich']"
+1725471616427_image_data.jpg,"Mushrooms, Baguette, Cucumbers, Cheese, Tomatoes, Sausages, Potatoes","['mushrooms', 'baguette', 'cucumbers', 'cheese', 'tomatoes', 'sausages', 'potatoes']"
+1725471640766_image_data.jpg,"Mushrooms, Baguette, Cucumbers, Tomatoes, Cheese, Sausages, Potatoes, Jalapenos, Mayonnaise, Cheese and onion spread, Ketchup, Mustard","['mushrooms', 'baguette', 'cucumbers', 'tomatoes', 'cheese', 'sausages', 'potatoes', 'jalapenos', 'mayonnaise', 'cheese and onion spread', 'ketchup', 'mustard']"
+1725477504119_image_data.jpg,Crisps,['crisps']
+1725530771813_image_data.jpg,Caramel and chocolate bar,['caramel and chocolate bar']
+1725543254947_image_data.jpg,"Sandwich, Tomatoes, Apple, Crisps","['sandwich', 'tomatoes', 'apple', 'crisps']"
+1725563631437_image_data.jpg,"Olives , Zucchini","['olives', 'zucchini']"
+1725624431627_image_data.jpg,Baguette sandwich,['baguette sandwich']
+1725662895323_image_data.jpg,"Potatoes, Beans, Sweet corn","['potatoes', 'beans', 'sweet corn']"
+1725873125893_image_data.jpg,Dairy milk chocolate bar,['dairy milk chocolate bar']
+1725879942774_image_data.jpg,"Whole wheat bread, Spinach, Eggs","['whole wheat bread', 'spinach', 'eggs']"
+1725880646929_image_data.jpg,Tangerine,['tangerine']
+1725906336029_image_data.jpg,"Croutons, Soup","['croutons', 'soup']"
+1725989102645_image_data.jpg,"Croutons, Chicken meat, Soup","['croutons', 'chicken meat', 'soup']"
+1725993541263_image_data.jpg,"Caramel and chocolate bar, Apple","['caramel and chocolate bar', 'apple']"
+1726056872997_image_data.jpg,"Crisps, Tangerine, Apple","['crisps', 'tangerine', 'apple']"
+1726057751386_image_data.jpg,Almonds,['almonds']
+1726086474951_image_data.jpg,"Spring rolls, Pickled vegetables, Meat","['spring rolls', 'pickled vegetables', 'meat']"
+1726135097650_image_data.jpg,"Whole wheat bread, Cheese spread","['whole wheat bread', 'cheese spread']"
+1726144400869_image_data.jpg,Empanada,['empanada']
+1726161080573_image_data.jpg,"Eggs, Noodles, Edemame, Meat/Bread","['eggs', 'noodles', 'edemame', 'meat/bread']"
+1726161660842_image_data.jpg,Caramel sweet,['caramel sweet']
+1726586573832_image_data.jpg,"Beans, Toasted bread, Scrambled eggs","['beans', 'toasted bread', 'scrambled eggs']"
+1726603344897_image_data.jpg,"Corn bread, Apple, Tangerine","['corn bread', 'apple', 'tangerine']"
+1726607136907_image_data.jpg,Corn bread,['corn bread']
+1726685119059_image_data.jpg,"Tangerine, Apple, Dairy milk chocolate ice cream bar","['tangerine', 'apple', 'dairy milk chocolate ice cream bar']"
+1726750038593_image_data.jpg,"Whole wheat bread, Cucumber, Tomato, Cheese, Lettuce, Tea, Coke, Tangerine","['whole wheat bread', 'cucumber', 'tomato', 'cheese', 'lettuce', 'tea', 'coke', 'tangerine']"
+1726771454251_image_data.jpg,"Noodles, Edemame, Broccoli, Chicken meat, Black sesame seeds","['noodles', 'edemame', 'broccoli', 'chicken meat', 'black sesame seeds']"
+1726774107168_image_data.jpg,Corn bread,['corn bread']
+1726143819500_image_data.jpg,"Bread with butter, Zucchini","['bread with butter', 'zucchini']"
+1726164678394_image_data.jpg,"Soup, Parsley, Rice","['soup', 'parsley', 'rice']"
+1726228626258_image_data.jpg,"Slice of bread, Cheese","['slice of bread', 'cheese']"
+1726418988502_image_data.jpg,"Meat, Ketchup","['meat', 'ketchup']"
+1726493330088_image_data.jpg,"Ravioli, Tomato sauce","['ravioli', 'tomato sauce']"
+1726563026363_image_data.jpg,"Edemame, Rice","['edemame', 'rice']"
+1726575769697_image_data.jpg,"Ravioli, Tomato sauce","['ravioli', 'tomato sauce']"
+1726596278145_image_data.jpg,"Tuna, Tomato sauce, Sweet corn","['tuna', 'tomato sauce', 'sweet corn']"
+1726666766911_image_data.jpg,"Aubergine, Lentils","['aubergine', 'lentils']"
+1726682661054_image_data.jpg,"Bread slices, Fried eggs","['bread slices', 'fried eggs']"
+1726729667537_image_data.jpg,Apple,['apple']
+1726736564553_image_data.jpg,"Whole wheat bread, Avocado, Ketchup","['whole wheat bread', 'avocado', 'ketchup']"
+1726744634273_image_data.jpg,"Ravioli, Tomato sauce","['ravioli', 'tomato sauce']"
+1726745215245_image_data.jpg,Chocolate,['chocolate']
+1726748999153_image_data.jpg,Fig,['fig']
+1726757622051_image_data.jpg,Apple,['apple']
+1726837368690_image_data.jpg,"Tomatoes, Cabbage","['tomatoes', 'cabbage']"
+1726858977835_image_data.jpg,"Green salad, Tomatoes, Couscous","['green salad', 'tomatoes', 'couscous']"
+1727180668672_image_data.jpg,"Flatbread, Cottage cheese","['flatbread', 'cottage cheese']"
+1727200867697_image_data.jpg,"Pasta, Tomatoes","['pasta', 'tomatoes']"
+1727277463449_image_data.jpg,Nut bar,['nut bar']
+1724918848300_image_data.jpg,Cashews,['cashews']
+1724933083960_image_data.jpg,Vegetable soup,['vegetable soup']
+1724933113549_image_data.jpg,"Vegetable soup, Croutons","['vegetable soup', 'croutons']"
+1724952184461_image_data.jpg,"Pasta, Tomato sauce, Cheese","['pasta', 'tomato sauce', 'cheese']"
+1725002739125_image_data.jpg,"Chocolate cornflakes, Milk, Tea with milk","['chocolate cornflakes', 'milk', 'tea with milk']"
+1725017661821_image_data.jpg,"Sandwich, Tomatoes, Cucumbers, Crisps","['sandwich', 'tomatoes', 'cucumbers', 'crisps']"
+1725096247032_image_data.jpg,"Mini pancakes, Chocolate milk","['mini pancakes', 'chocolate milk']"
+1725106651254_image_data.jpg,"Sandwich, Crisps","['sandwich', 'crisps']"
+1725119773747_image_data.jpg,"Burger, French fries, Ketchup","['burger', 'french fries', 'ketchup']"
+1725177601747_image_data.jpg,"Chocolate cornflakes, Milk, Tea with milk","['chocolate cornflakes', 'milk', 'tea with milk']"
+1725177975553_image_data.jpg,Banana,['banana']
+1725190331813_image_data.jpg,"Black pudding, Cherry tomatoes, Strawberries, Cucumbers, Cheese, Crisps","['black pudding', 'cherry tomatoes', 'strawberries', 'cucumbers', 'cheese', 'crisps']"
+1725210924557_image_data.jpg,"Rice, Meat, Peppers","['rice', 'meat', 'peppers']"
+1725265864944_image_data.jpg,"Chocolate cornflakes, Milk","['chocolate cornflakes', 'milk']"
+1725266413402_image_data.jpg,Banana,['banana']
+1725276645606_image_data.jpg,"Rice, Meat, Red peppers","['rice', 'meat', 'red peppers']"
+1725296568949_image_data.jpg,Pasta,['pasta']
+1725298132023_image_data.jpg,Chocolate pudding,['chocolate pudding']
+1725350517861_image_data.jpg,"Chocolate cornflakes, Banana","['chocolate cornflakes', 'banana']"
+1725363484572_image_data.jpg,"Strawberries, Crisps, Sandwich, Cucumber","['strawberries', 'crisps', 'sandwich', 'cucumber']"
+1725431536528_image_data.jpg,"Chocolate cornflakes, Milk","['chocolate cornflakes', 'milk']"
+1725517413014_image_data.jpg,Chocolate cornflakes,['chocolate cornflakes']
+1725517882042_image_data.jpg,Banana,['banana']
+1725538897464_image_data.jpg,"Bread, Beans, Apple","['bread', 'beans', 'apple']"
+1725555362851_image_data.jpg,"Mashed potatoes, Peppers","['mashed potatoes', 'peppers']"
+1725604805509_image_data.jpg,"Cereal, Tea with milk, Milk","['cereal', 'tea with milk', 'milk']"
+1725613169941_image_data.jpg,"Banana, Tea with milk","['banana', 'tea with milk']"
+1725613897945_image_data.jpg,"Tea with milk, Oreos","['tea with milk', 'oreos']"
+1725623243181_image_data.jpg,"Bread, Ham, Cheese, Crisps, Tea with milk","['bread', 'ham', 'cheese', 'crisps', 'tea with milk']"
+1725629495091_image_data.jpg,"Chocolate, Tea with milk","['chocolate', 'tea with milk']"
+1725695136793_image_data.jpg,"Cereak, Milk, Tea with milk","['cereak', 'milk', 'tea with milk']"
+1725705487667_image_data.jpg,"Tea with milk, Cookies","['tea with milk', 'cookies']"
+1725710867660_image_data.jpg,"Sausages, Bacon, Fried eggs, Toasted bread, Beans, Mushrooms, Hash browns, Black pudding","['sausages', 'bacon', 'fried eggs', 'toasted bread', 'beans', 'mushrooms', 'hash browns', 'black pudding']"
+1725729827740_image_data.jpg,Noodles,['noodles']
+1725730999447_image_data.jpg,Apple,['apple']
+1725787138113_image_data.jpg,"Bread, Scrambled eggs","['bread', 'scrambled eggs']"
+1725787180933_image_data.jpg,Tea with milk,['tea with milk']
+1725813342240_image_data.jpg,Milk chocolate bar,['milk chocolate bar']
+1725815963560_image_data.jpg,"Beans, Broccoli, Mashed potatoes, Sausages","['beans', 'broccoli', 'mashed potatoes', 'sausages']"
+1725825103358_image_data.jpg,Milk chocolate with nuts,['milk chocolate with nuts']
+1725864960864_image_data.jpg,"Tea with milk, ?","['tea with milk', '?']"
+1725877407385_image_data.jpg,Toasted bread,['toasted bread']
+1725882069222_image_data.jpg,"Soup, Cheese, Crackers","['soup', 'cheese', 'crackers']"
+1725884384825_image_data.jpg,"Tea with milk, Jaffa cakes","['tea with milk', 'jaffa cakes']"
+1725895380055_image_data.jpg,Apple,['apple']
+1725951017337_image_data.jpg,"Chocolate cornflakes, Milk, Tee with milk","['chocolate cornflakes', 'milk', 'tee with milk']"
+1725956515891_image_data.jpg,"Pain au chocolat, Tea with milk","['pain au chocolat', 'tea with milk']"
+1725966392381_image_data.jpg,Banana,['banana']
+1725971300127_image_data.jpg,"Baguette sandwich, Cucumbers, Cherry tomatoes, Crisps","['baguette sandwich', 'cucumbers', 'cherry tomatoes', 'crisps']"
+1725975279702_image_data.jpg,Chocolate bar,['chocolate bar']
+1726037886801_image_data.jpg,"Waffles, Tea with milk","['waffles', 'tea with milk']"
+1726046992822_image_data.jpg,"Jaffa cakes, Tea with milk","['jaffa cakes', 'tea with milk']"
+1726057004288_image_data.jpg,"Burger, French fires, Onion rings","['burger', 'french fires', 'onion rings']"
+1726074253212_image_data.jpg,"Tea with milk, Cookies","['tea with milk', 'cookies']"
+1726074290990_image_data.jpg,Cookie,['cookie']
+1726123485785_image_data.jpg,"Toasted bread, Butter, Jam, Tea with milk","['toasted bread', 'butter', 'jam', 'tea with milk']"
+1726131280204_image_data.jpg,Apple,['apple']
+1726135486920_image_data.jpg,Crisps,['crisps']
+1726135898706_image_data.jpg,"Jaffa cakes, Tea with milk","['jaffa cakes', 'tea with milk']"
+1726145894242_image_data.jpg,Cereal bar,['cereal bar']
+1726157148491_image_data.jpg,Sweets,['sweets']
+1726210285128_image_data.jpg,"Ham, Scrambled eggs","['ham', 'scrambled eggs']"
+1726214168772_image_data.jpg,"Coffee with milk, Cake pop","['coffee with milk', 'cake pop']"
+1726250577841_image_data.jpg,Cake,['cake']
+1726303341391_image_data.jpg,"Toasted bread, Apple, Tea with milk","['toasted bread', 'apple', 'tea with milk']"
+1726314291649_image_data.jpg,"Pepperoni pizza, Hot dog bun, Sausage, Ketchup, Cherry tomatoes, Ham, Crisps, Bread, Soft drink","['pepperoni pizza', 'hot dog bun', 'sausage', 'ketchup', 'cherry tomatoes', 'ham', 'crisps', 'bread', 'soft drink']"
+1726323072416_image_data.jpg,Chocolate ice cream bar,['chocolate ice cream bar']
+1726327511896_image_data.jpg,Chocolate biscuit,['chocolate biscuit']
+1726327521399_image_data.jpg,Chocolate biscuit,['chocolate biscuit']
+1726337375623_image_data.jpg,Jaffa cakes,['jaffa cakes']
+1726388763730_image_data.jpg,"Scrambled eggs, Greens, Bread , Tea with milk","['scrambled eggs', 'greens', 'bread', 'tea with milk']"
+1726401010568_image_data.jpg,Crisps,['crisps']
+1726416858077_image_data.jpg,Sweets,['sweets']
+1726422064960_image_data.jpg,Apple,['apple']
+1726468978402_image_data.jpg,"Cereal, Milk","['cereal', 'milk']"
+1726468992003_image_data.jpg,Tea with milk,['tea with milk']
+1726481791414_image_data.jpg,Biscuits,['biscuits']
+1726488709250_image_data.jpg,Soup,['soup']
+1726496635903_image_data.jpg,"Apple, Tea with milk","['apple', 'tea with milk']"
+1726555792988_image_data.jpg,"Tea with milk, Cereal, Milk","['tea with milk', 'cereal', 'milk']"
+1726567809212_image_data.jpg,Crisps,['crisps']
+1726567821514_image_data.jpg,Tea with milk,['tea with milk']
+1726568656297_image_data.jpg,Apple,['apple']
+1726571093480_image_data.jpg,Crackers,['crackers']
+1726586072982_image_data.jpg,Chocolate rice cake,['chocolate rice cake']
+1726602538618_image_data.jpg,Bread with butter,['bread with butter']
+1726602798955_image_data.jpg,"Noodles, Peppers, Broccoli, Zucchini, Baby corn","['noodles', 'peppers', 'broccoli', 'zucchini', 'baby corn']"
+1726602832568_image_data.jpg,Soup,['soup']
+1726641943208_image_data.jpg,"Cereal, Milk, Tea with milk","['cereal', 'milk', 'tea with milk']"
+1726656978093_image_data.jpg,"Crisps, Cheese, Bread, Ham","['crisps', 'cheese', 'bread', 'ham']"
+1726659107608_image_data.jpg,Caramel,['caramel']
+1726672360297_image_data.jpg,"Sweets, Tea with milk","['sweets', 'tea with milk']"
+1724921047751_image_data.jpg,"Cereal, Milk","['cereal', 'milk']"
+1724926984432_image_data.jpg,Apple,['apple']
+1724931839828_image_data.jpg,"Pasta , Tomato sauce, Cheese","['pasta', 'tomato sauce', 'cheese']"
+1724940269558_image_data.jpg,Carrots,['carrots']
+1725003792252_image_data.jpg,"Crackers, Apple, Coffee","['crackers', 'apple', 'coffee']"
+1725016708162_image_data.jpg,Spaghetti bolognese,['spaghetti bolognese']
+1725100697727_image_data.jpg,"Hummus, Apples, Tortilla chips, Dark chocolate corn thins, Soft drink","['hummus', 'apples', 'tortilla chips', 'dark chocolate corn thins', 'soft drink']"
+1725103684826_image_data.jpg,Sandwich,['sandwich']
+1725113670680_image_data.jpg,Dark chocolate corn thins,['dark chocolate corn thins']
+1725120333495_image_data.jpg,Sandwich,['sandwich']
+1725123832416_image_data.jpg,Dark chocolate corn thins,['dark chocolate corn thins']
+1725267804533_image_data.jpg,"Cereal, Milk","['cereal', 'milk']"
+1725281182211_image_data.jpg,"Whole wheat bread, Olives, Peppers, Carrots, Butter, Radishes, Hummus","['whole wheat bread', 'olives', 'peppers', 'carrots', 'butter', 'radishes', 'hummus']"
+1725361785340_image_data.jpg,"Wrap, Hummus, Radishes, Carrots","['wrap', 'hummus', 'radishes', 'carrots']"
+1725376504756_image_data.jpg,"Apple, Cheese spread","['apple', 'cheese spread']"
+1725389134337_image_data.jpg,"Burger, French fries, Cheese, Fanta soft drink","['burger', 'french fries', 'cheese', 'fanta soft drink']"
+1725522439573_image_data.jpg,"Apple, Yogurt, Tea","['apple', 'yogurt', 'tea']"
+1725535275965_image_data.jpg,Dark chocolate corn thins,['dark chocolate corn thins']
+1725542607357_image_data.jpg,Stew,['stew']
+1725612001536_image_data.jpg,"Biscuits, Tea / Coffee","['biscuits', 'tea / coffee']"
+1725619942293_image_data.jpg,Toasted bread,['toasted bread']
+1725634964528_image_data.jpg,Stew,['stew']
+1725803771774_image_data.jpg,"Sandwich, Greens","['sandwich', 'greens']"
+1725803787162_image_data.jpg,"Sandwich, Greens","['sandwich', 'greens']"
+1725811415649_image_data.jpg,Crisps,['crisps']
+1725822723692_image_data.jpg,"Pasta , Meat","['pasta', 'meat']"
+1725888055774_image_data.jpg,Wraps,['wraps']
+1725906462825_image_data.jpg,Stew,['stew']
+1725970969685_image_data.jpg,"Bread   , Smoked salmon, Avocado, Cheese spread, Tea / Coffee","['bread', 'smoked salmon', 'avocado', 'cheese spread', 'tea / coffee']"
+1725993277903_image_data.jpg,"Chocolate   , Hazelnuts","['chocolate', 'hazelnuts']"
+1726045967182_image_data.jpg,"Apple, Greek yogurt, Granola, Tea / Coffee","['apple', 'greek yogurt', 'granola', 'tea / coffee']"
+1726046241373_image_data.jpg,"Apple, Greek yogurt, Granola, Tea / Coffee","['apple', 'greek yogurt', 'granola', 'tea / coffee']"
+1726061071210_image_data.jpg,"Bread, Hummus, Radishes, Olives, Scrambled eggs","['bread', 'hummus', 'radishes', 'olives', 'scrambled eggs']"
+1726073571190_image_data.jpg,Apple,['apple']
+1726080826430_image_data.jpg,Dark chocolate corn thins,['dark chocolate corn thins']
+1726137036460_image_data.jpg,Biscuits,['biscuits']
+1726141692731_image_data.jpg,Spaghetti bolognese,['spaghetti bolognese']
+1726145668993_image_data.jpg,Dark chocolate  ,['dark chocolate']
+1726162197192_image_data.jpg,Pizza,['pizza']
+1726237934093_image_data.jpg,"Tortilla chips, Hummus","['tortilla chips', 'hummus']"
+1726239331090_image_data.jpg,"Ravioli, Tomato sauce","['ravioli', 'tomato sauce']"
+1726254254434_image_data.jpg,"Ravioli, Tomato sauce","['ravioli', 'tomato sauce']"
+1726485365645_image_data.jpg,"Tea / Coffee, Smoked salmon, Cheese spread, Avocado, Bread","['tea / coffee', 'smoked salmon', 'cheese spread', 'avocado', 'bread']"
+1726491621937_image_data.jpg,KitKat chocolate bar,['kitkat chocolate bar']
+1726510029733_image_data.jpg,"Cheese spread, Hummus, Olives, Cherry tomatoes, Cheddar, Radler / Beer","['cheese spread', 'hummus', 'olives', 'cherry tomatoes', 'cheddar', 'radler / beer']"
+1726574533289_image_data.jpg,Dark chocolate corn thins,['dark chocolate corn thins']
+1726581401890_image_data.jpg,"Whole wheat bread, Cheddar, Cherry tomatoes, Olives, Hummus, Olive oil, Sausages","['whole wheat bread', 'cheddar', 'cherry tomatoes', 'olives', 'hummus', 'olive oil', 'sausages']"
+1726589945542_image_data.jpg,Mango sorbet,['mango sorbet']
+1726660001320_image_data.jpg,Ravioli,['ravioli']
+1726684978215_image_data.jpg,Chicken and sweet pepper poke,['chicken and sweet pepper poke']
+1726740019344_image_data.jpg,"Granola, Yogurt, Apple","['granola', 'yogurt', 'apple']"
+1726755441841_image_data.jpg,"Whole wheat bread, Hummus, Olive oil","['whole wheat bread', 'hummus', 'olive oil']"
+1725009370079_image_data.jpg,Yogurt,['yogurt']
+1725014760584_image_data.jpg,"Strawberries, Blueberries, Grapes","['strawberries', 'blueberries', 'grapes']"
+1725015265114_image_data.jpg,"Strawberries, Blueberries, Grapes","['strawberries', 'blueberries', 'grapes']"
+1725020228677_image_data.jpg,"Carrots, Pickled cabbage, Potato, Chicken meat, Green peas","['carrots', 'pickled cabbage', 'potato', 'chicken meat', 'green peas']"
+1725021280821_image_data.jpg,"Carrots, Pickled cabbage, Potato, Green peas","['carrots', 'pickled cabbage', 'potato', 'green peas']"
+1725027484251_image_data.jpg,"White chocolates, Berries","['white chocolates', 'berries']"
+1725032168935_image_data.jpg,KitKat chocolate bar,['kitkat chocolate bar']
+1725036839748_image_data.jpg,"Yorkshire pudding, Potato, Bacon, Chicken meat, Pickled cabbage, Carrots, Green peas","['yorkshire pudding', 'potato', 'bacon', 'chicken meat', 'pickled cabbage', 'carrots', 'green peas']"
+1725288437388_image_data.jpg,Cheese  ,['cheese']
+1725295526913_image_data.jpg,Banana,['banana']
+1725295598023_image_data.jpg,Blueberries,['blueberries']
+1725295922603_image_data.jpg,"Crackers, Mayonnaise","['crackers', 'mayonnaise']"
+1725345947389_image_data.jpg,Fruit yogurt,['fruit yogurt']
+1725363041536_image_data.jpg,"Carrots, Hummus, Cheese","['carrots', 'hummus', 'cheese']"
+1725363459262_image_data.jpg,Crisps,['crisps']
+1725370594981_image_data.jpg,Sausage roll,['sausage roll']
+1725525575990_image_data.jpg,Fruit yogurt,['fruit yogurt']
+1725609167928_image_data.jpg,Banana,['banana']
+1725617451188_image_data.jpg,Fruit yogurt,['fruit yogurt']
+1725621080912_image_data.jpg,"Strawberries, Grapes, Blueberries","['strawberries', 'grapes', 'blueberries']"
+1725624822203_image_data.jpg,Stew,['stew']
+1725624947314_image_data.jpg,Corn puffs,['corn puffs']
+1725625226017_image_data.jpg,Cheese,['cheese']
+1725872943752_image_data.jpg,Fruit yogurt,['fruit yogurt']
+1725877215126_image_data.jpg,Mixed nuts,['mixed nuts']
+1725883926625_image_data.jpg,Crisps,['crisps']
+1725885491418_image_data.jpg,"Doughnut, Jam","['doughnut', 'jam']"
+1725961055667_image_data.jpg,Cheese sticks,['cheese sticks']
+1725966972079_image_data.jpg,Pizza,['pizza']
+1725968236727_image_data.jpg,Corn puffs,['corn puffs']
+1725979577270_image_data.jpg,Cheese  ,['cheese']
+1726040942126_image_data.jpg,Pills ,['pills']
+1726056942728_image_data.jpg,"Cheese, Ham, Cherry tomatoes, Corn puffs","['cheese', 'ham', 'cherry tomatoes', 'corn puffs']"
+1726062317612_image_data.jpg,Chocolate rice cake,['chocolate rice cake']
+1726136755092_image_data.jpg,Fruit yogurt,['fruit yogurt']
+1726141516705_image_data.jpg,Crisps,['crisps']
+1726143009109_image_data.jpg,Chocolate rice cake,['chocolate rice cake']
+1726149239163_image_data.jpg,"Strawberries, Raspberries, Grapes","['strawberries', 'raspberries', 'grapes']"
+1726158533482_image_data.jpg,Crackers,['crackers']
+1726471047956_image_data.jpg,"Bread, Hummus, Avocado spread, Cheese spread, Salami, Radishes, Cucumbers","['bread', 'hummus', 'avocado spread', 'cheese spread', 'salami', 'radishes', 'cucumbers']"
+1726471105702_image_data.jpg,"Bread, Hummus, Avocado spread, Cheese spread, Salami, Radishes, Cucumbers","['bread', 'hummus', 'avocado spread', 'cheese spread', 'salami', 'radishes', 'cucumbers']"
+1726489896355_image_data.jpg,"French toast, Cherry tomatoes, Olives, Salami, Bacon","['french toast', 'cherry tomatoes', 'olives', 'salami', 'bacon']"
+1726576301650_image_data.jpg,"Soup, Bread with butter","['soup', 'bread with butter']"
+1725597741899_image_data.jpg,Croissant,['croissant']
+1725623975422_image_data.jpg,"Carrots, Cucumbers, Chicken meat","['carrots', 'cucumbers', 'chicken meat']"
+1725856429932_image_data.jpg,Toasted bread ,['toasted bread']
+1725880937269_image_data.jpg,"Chicken meat, Peppers","['chicken meat', 'peppers']"
+1725885257589_image_data.jpg,"Oat bar, Dark chocolate","['oat bar', 'dark chocolate']"
+1725970840146_image_data.jpg,"Pasta , Sauce","['pasta', 'sauce']"
+1726028969297_image_data.jpg,"Toasted bread , Butter, Jam, Cheese","['toasted bread', 'butter', 'jam', 'cheese']"
+1726115527980_image_data.jpg,"Toasted bread , Butter, Jam","['toasted bread', 'butter', 'jam']"
+1726202304286_image_data.jpg,"Toasted bread , Butter, Jam","['toasted bread', 'butter', 'jam']"
+1726461983890_image_data.jpg,"Toasted bread , Butter, Jam","['toasted bread', 'butter', 'jam']"
+1726547874111_image_data.jpg,"Bagel, Chocolate spread","['bagel', 'chocolate spread']"
+1726634588477_image_data.jpg,"Bagel, Chocolate spread","['bagel', 'chocolate spread']"
+1726721275641_image_data.jpg,"Crumpets, Chocolate spread","['crumpets', 'chocolate spread']"
+1726808522845_image_data.jpg,"Crumpets, Chocolate spread","['crumpets', 'chocolate spread']"
+1727066275753_image_data.jpg,"Bagel, Butter, Jam","['bagel', 'butter', 'jam']"
+1727093705798_image_data.jpg,"Bagel, Crisps","['bagel', 'crisps']"
+1727152135429_image_data.jpg,"Bagel, Chocolate spread","['bagel', 'chocolate spread']"
+1727238916531_image_data.jpg,"Bagel, Chocolate spread","['bagel', 'chocolate spread']"
+1727267086781_image_data.jpg,"Bagel, Ham","['bagel', 'ham']"
+1727325853127_image_data.jpg,"Toasted bread , Butter, Jam","['toasted bread', 'butter', 'jam']"
